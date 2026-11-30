@@ -1,1 +1,2 @@
-multiprocessing
+# Third-party dependencies for Python entrypoints
+redis>=5.0,<7
