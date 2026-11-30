@@ -1,0 +1,35 @@
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+.secure_env/
+.ssh/
+.android/adbkey
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+mint_secret_base58.txt
+**/mint_secret_base58.txt
+mint-authority.json
+
+# Shell / REPL history
+.bash_history
+.node_repl_history
+.lesshst
+
+# Local toolchains and generated files
+.android/
+.cache/
+.cargo/
+.npm/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
